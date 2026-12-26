@@ -5,7 +5,7 @@ fastapi==0.165.0
 uvicorn[standard]==0.54.0
 
 # LLM provider SDKs
-openai==3.72.0
+openai==3.76.1
 anthropic==2.24.0
 sentence-transformers==6.3.0
 
